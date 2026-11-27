@@ -5,22 +5,22 @@
 class Tmuxai < Formula
   desc "AI-Powered, Non-Intrusive Terminal Assistant"
   homepage "https://tmuxai.dev/"
-  version "2.5.0"
+  version "2.6.0"
 
   depends_on "tmux"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.5.0/tmuxai_Darwin_amd64.tar.gz"
-      sha256 "377e71f28247b5cce0adfe381fb544978a1c3f6d968f1d6805eda4d652cb8d0c"
+      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.6.0/tmuxai_Darwin_amd64.tar.gz"
+      sha256 "46bb8880d32d8ec8067cded2c28f99de1ac80b1ae59d291ade1a0379ba081c55"
 
       define_method(:install) do
         bin.install "tmuxai"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.5.0/tmuxai_Darwin_arm64.tar.gz"
-      sha256 "a197892270332216ebbba9589a4419e1cee44e6c5286248ef82c7a8be317ac65"
+      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.6.0/tmuxai_Darwin_arm64.tar.gz"
+      sha256 "32b14adc9a402a21bb61ca5982a8b657cfec3b3fff9ca914b3eaa1a453e6f11a"
 
       define_method(:install) do
         bin.install "tmuxai"
@@ -30,15 +30,15 @@ class Tmuxai < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.5.0/tmuxai_Linux_amd64.tar.gz"
-      sha256 "55f2cbd08c0fb5c3cffeb7b41bd0674b10963aeddc7594c3d0e44cff2477ddc6"
+      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.6.0/tmuxai_Linux_amd64.tar.gz"
+      sha256 "d22bcf030c3890ba067e0ea48e184872144e965532a9d33c31e5a8995a3bc9ae"
       define_method(:install) do
         bin.install "tmuxai"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.5.0/tmuxai_Linux_arm64.tar.gz"
-      sha256 "362370d4c8ba20720fd6ed0fa2b900c537b9ff734eba8d291991298f60113247"
+      url "https://github.com/alvinunreal/tmuxai/releases/download/v2.6.0/tmuxai_Linux_arm64.tar.gz"
+      sha256 "47ec266164092ccb05218d3e08db58b7b613216d8019a498d36d4a50d5302635"
       define_method(:install) do
         bin.install "tmuxai"
       end
